@@ -4,6 +4,8 @@
 
 DateSense AI is a research-oriented Streamlit web application for classifying seven date fruit varieties (**BERHI**, **DEGLET**, **DOKOL**, **IRAQI**, **ROTANA**, **SAFAVI**, and **SOGAY**) using an existing trained PyTorch Artificial Neural Network (`models/ann_model.pth`). It combines deterministic feature standardization, strict input validation, single-record and batch CSV inference, interactive dataset exploration, and transparent model evaluation.
 
+**Live Streamlit App:** [https://mehedinoorneo-datesense-ai-app-0k1ovb.streamlit.app/](https://mehedinoorneo-datesense-ai-app-0k1ovb.streamlit.app/)
+
 ---
 
 ## Model & Dataset Overview
